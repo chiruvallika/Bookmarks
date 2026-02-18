@@ -4,8 +4,8 @@ A simple, real-time bookmark manager built with **Next.js (App Router)**, **Supa
 
 ## Live URL
 
-**Deployed on Vercel:** [https://your-app.vercel.app](https://your-app.vercel.app)
-*(Replace with your actual Vercel URL after deployment)*
+**Deployed on Vercel:** [https://smart-bookmarks-lime.vercel.app/](https://smart-bookmarks-lime.vercel.app/)
+_(Replace with your actual Vercel URL after deployment)_
 
 ## Features
 
@@ -19,15 +19,15 @@ A simple, real-time bookmark manager built with **Next.js (App Router)**, **Supa
 
 ## Tech Stack
 
-| Layer          | Technology                             |
-| -------------- | -------------------------------------- |
-| Framework      | Next.js 14 (App Router)                |
-| Language       | TypeScript                             |
-| Styling        | Tailwind CSS                           |
-| Auth           | Supabase Auth (Google OAuth)           |
-| Database       | Supabase PostgreSQL with RLS           |
-| Real-time      | Supabase Realtime (Postgres CDC)       |
-| Hosting        | Vercel                                 |
+| Layer     | Technology                       |
+| --------- | -------------------------------- |
+| Framework | Next.js 14 (App Router)          |
+| Language  | TypeScript                       |
+| Styling   | Tailwind CSS                     |
+| Auth      | Supabase Auth (Google OAuth)     |
+| Database  | Supabase PostgreSQL with RLS     |
+| Real-time | Supabase Realtime (Postgres CDC) |
+| Hosting   | Vercel                           |
 
 ## Database Schema
 
@@ -109,8 +109,8 @@ CREATE TABLE bookmarks (
 ### 1. Clone and Install
 
 ```bash
-git clone https://github.com/your-username/smart-bookmarks.git
-cd smart-bookmarks
+git clone https://github.com/chiruvallika/Bookmarks.git
+cd Bookmarks
 npm install
 ```
 
@@ -175,6 +175,7 @@ Open [http://localhost:3000](http://localhost:3000).
 4. Deploy!
 
 **Important:** After deploying, add your Vercel URL to:
+
 - Supabase Authentication > URL Configuration > Site URL
 - Supabase Authentication > URL Configuration > Redirect URLs
 - Google Cloud Console > OAuth consent screen > Authorized redirect URIs
